@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Barbers | Premium Grooming in Central London</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/48/scissors.png">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="scissor-icon">
+                <i class="fas fa-cut"></i>
+            </div>
+            <div class="loading-text">Elite Barbers</div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-elite">ELITE</span>
+                        <span class="logo-barbers">BARBERS</span>
+                    </div>
+                </a>
+                
+                <nav class="desktop-nav">
+                    <ul class="nav-links">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#barbers" class="nav-link">Barbers</a></li>
+                        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-cta">
+                    <a href="tel:+442071234567" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>020 7123 4567</span>
+                    </a>
+                    <button class="btn btn-book" id="bookBtn">Book Now</button>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-elite">ELITE</span>
+                        <span class="logo-barbers">BARBERS</span>
+                    </div>
+                </div>
+                <button class="mobile-close-btn" id="mobileCloseBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="#home" class="mobile-nav-link">Home</a></li>
+                <li><a href="#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="#barbers" class="mobile-nav-link">Barbers</a></li>
+                <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="mobile-nav-link">Reviews</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-contact-info">
+                <a href="tel:+442071234567" class="mobile-phone">
+                    <i class="fas fa-phone"></i>
+                    020 7123 4567
+                </a>
+                <div class="mobile-address">
+                    <i class="fas fa-map-marker-alt"></i>
+                    69 Marchmont St, London WC1N 1AP
+                </div>
+                <button class="btn btn-book-mobile" id="bookBtnMobile">Book Appointment</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-bg-image"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>EST. 2022</span>
+                </div>
+                <h1 class="hero-title">Precision Cuts for the Modern Gentleman</h1>
+                <p class="hero-subtitle">Experience premium barbering in the heart of London. Traditional craftsmanship meets contemporary style.</p>
+                
+                <div class="hero-cta">
+                    <button class="btn btn-primary" id="heroBookBtn">
+                        <span>Book Your Appointment</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <a href="#services" class="btn btn-secondary">
+                        <span>View Services</span>
+                        <i class="fas fa-scissors"></i>
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="719">0</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="99">0</div>
+                        <div class="stat-label">% Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <div class="scroll-line"></div>
+                <div class="scroll-text">Scroll</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Services</div>
+                <h2 class="section-title">Premium Grooming Services</h2>
+                <p class="section-subtitle">From classic cuts to modern styles, we provide the complete gentleman's grooming experience</p>
+            </div>
+            
+            <!-- Service Toggle -->
+            <div class="service-toggle">
+                <button class="toggle-btn active" data-filter="all">All Services</button>
+                <button class="toggle-btn" data-filter="hair">Hair</button>
+                <button class="toggle-btn" data-filter="beard">Beard</button>
+                <button class="toggle-btn" data-filter="premium">Premium</button>
+            </div>
+            
+            <!-- Desktop Grid View -->
+            <div class="services-grid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+            
+            <!-- Mobile Slider View -->
+            <div class="service-slider">
+                <div class="swiper serviceSwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Gallery</div>
+                <h2 class="section-title">Our Work & Space</h2>
+                <p class="section-subtitle">Step inside our modern barbershop and see our craftsmanship in action</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+            
+            <div class="gallery-viewer" id="galleryViewer">
+                <button class="viewer-close" id="viewerClose">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="viewer-image-container">
+                    <img src="" alt="" id="viewerImage">
+                </div>
+                <div class="viewer-caption" id="viewerCaption"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Testimonials</div>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Real reviews from our satisfied customers on Google</p>
+            </div>
+            
+            <div class="reviews-slider">
+                <div class="swiper reviewsSwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <div class="section-label">Contact Us</div>
+                        <h2 class="section-title">Visit Our Barbershop</h2>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Our Location</h4>
+                                <p>69 Marchmont St, London WC1N 1AP, United Kingdom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <p>020 7123 4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Opening Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
+                                <p>Saturday: 9:00 AM - 6:00 PM</p>
+                                <p>Sunday: 10:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            
+                            
+                        </div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <div class="map-placeholder" id="mapPlaceholder">
+                            <i class="fas fa-map"></i>
+                            <p>Interactive Map Location</p>
+                            <small>Click to open in Google Maps</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form">
+                    <div class="form-header">
+                        <h3>Book Your Appointment</h3>
+                        <p>Fill out the form below and we'll confirm your booking within 24 hours</p>
+                    </div>
+                    
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select required>
+                                    <option value="" disabled selected>Select Service</option>
+                                    <option value="haircut">Skin Fades - £25</option>
+                                    <option value="beard">Beard Trim - £30</option>
+                                    <option value="shave">Hair Washing & Styling - £15</option>
+                                    <option value="combo">Beard Trim & Shape - £18</option>
+                                    <option value="hot">Hot Towel Shave - £38</option>
+                                    <option value="facial">Facial/Beverage Extras - £20</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Additional Notes (Optional)" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-submit">
+                            <span>Book Appointment</span>
+                            <i class="fas fa-check"></i>
+                        </button>
+                    </form>
+                    
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>Booking Request Sent!</h4>
+                        <p>We'll contact you within 24 hours to confirm your appointment.</p>
+                        <button class="btn btn-close-modal" id="closeSuccessBtn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-elite">ELITE</span>
+                            <span class="logo-barbers">BARBERS</span>
+                        </div>
+                    </div>
+                    <p class="footer-about">Premium barbering services in central London since 2022. Traditional craftsmanship meets modern style.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#barbers">Our Barbers</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Men's Haircut</a></li>
+                        <li><a href="#services">Skin Fades</a></li>
+                        <li><a href="#services">Hair Washing & Styling</a></li>
+                        <li><a href="#services">Beard Trim & Shape</a></li>
+                        <li><a href="#services">Hot Towel Shave</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 69 Marchmont St, London WC1N 1AP</p>
+                        <p><i class="fas fa-phone"></i> 020 7123 4567</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Barbers. All rights reserved. | Designed for the Modern Gentleman</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <h3>Book Your Appointment</h3>
+                <p>Select your preferred service, date, and time</p>
+            </div>
+            <div class="modal-body">
+                <form id="quickBookingForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="" disabled selected>Select Service</option>
+                            <option value="haircut">Men's Haircut</option>
+                            <option value="beard">Skin Fades</option>
+                            <option value="shave">Hair Washing & Styling</option>
+                            <option value="combo">Beard Trim & Shape</option>
+                            <option value="hot">Hot Towel Shave</option>
+                            <option value="facial">Facial/Beverage Extras</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-submit-modal">
+                        <span>Confirm Booking</span>
+                        <i class="fas fa-check"></i>
+                    </button>
+                </form>
+                <div class="modal-success" id="modalSuccess">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Booking Confirmed!</h4>
+                    <p>Your appointment has been scheduled. We'll send you a confirmation SMS.</p>
+                    <button class="btn btn-close-modal" id="closeModalBtn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
